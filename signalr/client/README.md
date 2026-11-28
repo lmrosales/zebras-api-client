@@ -32,7 +32,3 @@ err = client.SendMethod(ctx, "MakeRoom", request)
 // Close connection
 client.Close()
 ```
-
-## License
-
-BSD 2-Clause (see ../LICENSE)
