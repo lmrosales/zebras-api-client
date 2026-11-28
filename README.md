@@ -1,10 +1,12 @@
-# Zebras API Client
+# zebras! API Client
 
 Go client libraries for osu!web and osu-server-spectator APIs.
 
 ## Packages
 
 - **auth** - OAuth authentication (client credentials & authorization code)
+- **signalr** - SignalR client for the osu! referee hub
+- **webapi** - osu!web API v2 client
 
 ## Installation
 
